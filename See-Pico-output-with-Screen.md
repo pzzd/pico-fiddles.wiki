@@ -17,7 +17,7 @@ The output shows the path to the device:
 
 To see the Pico output in Terminal:
 
-	screen screen /dev/tty.usbmodem14201
+	screen /dev/tty.usbmodem14201
 
 
 To stop screen, you kill the screen process with control AK.
